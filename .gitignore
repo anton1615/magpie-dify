@@ -1,0 +1,7 @@
+node_modules/
+.sandbox/
+.env
+*.log
+*.out
+.DS_Store
+magpie-dify-state.json

@@ -1,0 +1,42 @@
+{
+  "name": "magpie-dify",
+  "version": "0.1.0",
+  "description": "Prototype Magpie provider plugin exposing Dify Cloud (cloud.dify.ai) trial AI credits: per-request model/prompt override over the Console debug API, with OpenAI-compatible streaming and prompt-based tool-call emulation.",
+  "type": "module",
+  "main": "./index.mjs",
+  "scripts": {
+    "build:catalog": "node scripts/build-catalog.mjs",
+    "test": "bun test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anton1615/magpie-dify.git"
+  },
+  "homepage": "https://github.com/anton1615/magpie-dify#readme",
+  "bugs": {
+    "url": "https://github.com/anton1615/magpie-dify/issues"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode-plugin",
+    "dify",
+    "provider",
+    "llm"
+  ],
+  "files": [
+    "index.mjs",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "magpie": {
+    "name": "Dify Cloud",
+    "summary": {
+      "en": "Dify Cloud sandbox AI credits in Magpie: console-session cookie auth, 23 models across OpenAI/Gemini/Tongyi, streaming and emulated tool calls.",
+      "zh-TW": "把 Dify Cloud sandbox 的 AI credits 接進 Magpie：用 console session cookies 登入，支援 OpenAI/Gemini/Tongyi 共 23 個模型、串流與工具呼叫模擬。"
+    },
+    "maxConcurrency": 1
+  }
+}
